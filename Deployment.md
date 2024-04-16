@@ -1,0 +1,5 @@
+- Create .env
+- Define `DOMAIN` in `static/js/main.js`
+- Install requirements
+- Migrate
+- Create superuser
